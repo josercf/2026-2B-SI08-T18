@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Final advising session &middot; SI08 T18</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+  <link rel="stylesheet" href="../assets/css/inteli-brand.css">
+  <link rel="stylesheet" href="../assets/css/inteli-theme.css">
+  <link rel="stylesheet" href="../assets/css/orientacao.css">
+  <link rel="stylesheet" href="../assets/css/retrospectiva.css">
+  <link rel="stylesheet" href="../assets/css/inteli-print.css" media="print">
+  <style>
+    .tab{width:100%;border-collapse:collapse;font-size:20px;margin-top:14px}
+    .tab th,.tab td{padding:7px 10px;border-bottom:1px solid rgba(0,0,0,.12);text-align:left}
+    .tab th{font-weight:700}
+    .tab td.n,.tab th.n{text-align:right}
+    .duas{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:14px;font-size:21px}
+    .duas h4{margin:0 0 8px;font-size:23px}
+    .duas ul{margin:0;padding-left:22px}.duas li{margin-bottom:7px}
+    .lista{font-size:22px;margin-top:16px}.lista li{margin-bottom:10px}
+    .aviso{margin-top:18px;padding:14px 18px;border-left:6px solid #e5242c;background:rgba(229,36,44,.08);font-size:22px}
+    .fonte{position:absolute;bottom:56px;left:64px;right:64px;font-size:14px;opacity:.7}
+    .cal{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:16px;font-size:18px}
+    .cal div{border:1px solid rgba(0,0,0,.15);border-radius:8px;padding:12px}
+    .cal b{display:block;font-size:20px;margin-bottom:6px}
+    .numeros-grandes .valor{font-size:52px !important;white-space:nowrap}
+    .cal .forte{border:2px solid #e5242c}
+  </style>
+</head>
+<body>
+<div class="reveal"><div class="slides">
+
+<section class="cover-slide">
+  <div class="cover-panel"><div class="cover-content">
+    <div class="cover-brand-mark"><img src="../assets/img/inteli-logo-negativa.svg" alt="Inteli"></div>
+    <p class="cover-eyebrow">Information Systems &middot; Module 08 &middot; Class T18 &middot; 2026-2B</p>
+    <div class="cover-accent"></div>
+    <h1>Final advising session</h1>
+    <h3>How our kanban grew up, a megaproject to argue about, the exam and this week's plan</h3>
+  </div></div>
+</section>
+
+<section class="content-slide agenda-slide">
+  <div class="top-bar"></div>
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-negativa.svg" alt="Inteli">
+  <div class="slide-title-area"><div class="accent-bar"></div><h2>Agenda</h2></div>
+  <ol class="agenda-list">
+    <li>From empty boards to a working kanban: Sprints 1 to 4</li>
+    <li>Case discussion: London Heathrow Terminal 5</li>
+    <li>How you did in the module exam</li>
+    <li>This week: final slides, Sprint Review at the Army, deliveries</li>
+  </ol>
+  <div class="slide-footer"><p class="footer-bar">SI08 &middot; T18 &middot; Final advising session</p><p class="footer-page">2</p></div>
+</section>
+
+<section class="section-slide">
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-positiva.svg" alt="Inteli">
+  <p class="section-eyebrow">Part A</p><div class="accent-bar"></div>
+  <h2>How our kanban grew up</h2>
+  <h3>GitLab data by group, without names</h3>
+</section>
+
+<section class="content-slide">
+  <div class="top-bar"></div>
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-positiva.svg" alt="Inteli">
+  <div class="slide-title-area"><div class="accent-bar"></div><h2>Where we started: the boards on 16/10, two days into Sprint 1</h2></div>
+  <table class="tab">
+    <tr><th>Group</th><th class="n">Cards</th><th class="n">Students with a card</th><th>What we saw</th></tr>
+    <tr><td>G01</td><td class="n">1</td><td class="n">1 of 8</td><td>Only a "test" card</td></tr>
+    <tr><td>G02</td><td class="n">4</td><td class="n">3 of 8</td><td>The whole DMC in one 2h card, waiting review with no MR</td></tr>
+    <tr><td>G03</td><td class="n">0</td><td class="n">0 of 7</td><td>Empty board, no commits</td></tr>
+    <tr><td>G04</td><td class="n">1</td><td class="n">1 of 8</td><td>One good card, closed without an MR</td></tr>
+    <tr><td>G05</td><td class="n">65</td><td class="n">8 of 8</td><td>Full coverage, but 56 cards with the same 2h estimate and one MR with 34 commits</td></tr>
+  </table>
+  <p class="aviso">Four of five groups had a board that did not describe the work. The kanban existed, but nobody could manage with it.</p>
+  <div class="slide-footer"><p class="footer-bar">SI08 &middot; T18 &middot; Final advising session</p><p class="footer-page">4</p></div>
+</section>
+
+<section class="content-slide">
+  <div class="top-bar"></div>
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-positiva.svg" alt="Inteli">
+  <div class="slide-title-area"><div class="accent-bar"></div><h2>Sprint 1 to Sprint 3: more work flowing, faster, and with review</h2></div>
+  <div class="numeros-grandes">
+    <div class="numero"><p class="valor">278 &rarr; 433</p><p class="rotulo">issues closed per sprint</p><p class="rotulo">Sprint 2: 357</p></div>
+    <div class="numero verde"><p class="valor">64% &rarr; 86%</p><p class="rotulo">merge requests with a reviewer</p><p class="rotulo">Sprint 2: 82%</p></div>
+    <div class="numero destaque"><p class="valor">10.1 &rarr; 4.0</p><p class="rotulo">days from issue opened to closed, Sprint 2 &rarr; Sprint 3 (median of the groups)</p><p class="rotulo">Sprint 1: 5.9</p></div>
+  </div>
+  <p class="lista">Sprint 2 was the turning point the wrong way: cards stayed open for ten days. In Sprint 3 cards got smaller and moved in about four days.</p>
+  <p class="fonte">Source: GitLab API, five group projects. Sprint 1: 14/10 to 23/10; Sprint 2: 26/10 to 06/11; Sprint 3: 09/11 to 19/11.</p>
+  <div class="slide-footer"><p class="footer-bar">SI08 &middot; T18 &middot; Final advising session</p><p class="footer-page">5</p></div>
+</section>
+
+<section class="content-slide">
+  <div class="top-bar"></div>
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-positiva.svg" alt="Inteli">
+  <div class="slide-title-area"><div class="accent-bar"></div><h2>Every group improved code review; G03 went from 31% to 88%</h2></div>
+  <table class="tab">
+    <tr><th>Group</th><th class="n">MRs reviewed, S1</th><th class="n">MRs reviewed, S3</th><th class="n">Issues closed S1 &rarr; S3</th><th class="n">Issue lead time S1 &rarr; S2 &rarr; S3 (days)</th></tr>
+    <tr><td>G01</td><td class="n">55%</td><td class="n">89%</td><td class="n">52 &rarr; 76</td><td class="n">5.9 &rarr; 10.2 &rarr; 6.6</td></tr>
+    <tr><td>G02</td><td class="n">80%</td><td class="n">93%</td><td class="n">54 &rarr; 86</td><td class="n">3.3 &rarr; 8.8 &rarr; 3.8</td></tr>
+    <tr><td>G03</td><td class="n">31%</td><td class="n">88%</td><td class="n">33 &rarr; 66</td><td class="n">7.2 &rarr; 11.0 &rarr; 4.0</td></tr>
+    <tr><td>G04</td><td class="n">80%</td><td class="n">81%</td><td class="n">67 &rarr; 116</td><td class="n">5.4 &rarr; 9.4 &rarr; 3.6</td></tr>
+    <tr><td>G05</td><td class="n">64%</td><td class="n">85%</td><td class="n">72 &rarr; 89</td><td class="n">6.1 &rarr; 10.1 &rarr; 6.8</td></tr>
+  </table>
+  <p class="lista">All students committed in every sprint. In Sprint 3 every member of every group reviewed at least one merge request.</p>
+  <div class="slide-footer"><p class="footer-bar">SI08 &middot; T18 &middot; Final advising session</p><p class="footer-page">6</p></div>
+</section>
+
+<section class="content-slide">
+  <div class="top-bar"></div>
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-positiva.svg" alt="Inteli">
+  <div class="slide-title-area"><div class="accent-bar"></div><h2>Sprint 4: the board now plans the work; the next step is to trace it</h2></div>
+  <div class="duas">
+    <div><h4>What became normal</h4><ul>
+      <li>Cards with a size label (S/M/L/XL or P/M/G/GG) and a due date in all groups</li>
+      <li>A milestone per sprint, with no [OBSOLETE] cards left in Sprint 04</li>
+      <li>Reviewers on most merge requests, with real reading time</li>
+      <li>Work spread across the sprint, not only on the last night</li>
+    </ul></div>
+    <div><h4>What still breaks the flow</h4><ul>
+      <li>Merge requests without "Closes #n": the card and the code do not meet</li>
+      <li>Cards closed in batch hours or days after the merge (one batch of 9 cards in one minute on 04/12)</li>
+      <li>Two groups still leave the time estimate empty</li>
+      <li>Self-merge, or merges a few minutes after opening</li>
+    </ul></div>
+  </div>
+  <p class="aviso">A card closed by hand days later tells the story of the sprint after it ended. The board is useful only if it moves with the code.</p>
+  <div class="slide-footer"><p class="footer-bar">SI08 &middot; T18 &middot; Final advising session</p><p class="footer-page">7</p></div>
+</section>
+
+<section class="content-slide">
+  <div class="top-bar"></div>
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-positiva.svg" alt="Inteli">
+  <div class="slide-title-area"><div class="accent-bar"></div><h2>Take it to the next modules</h2></div>
+  <ol class="lista">
+    <li>A card is born small: if it takes more than two days, split it.</li>
+    <li>Estimate before you start, then compare with what really happened.</li>
+    <li>One branch per card, one merge request per branch, "Closes #n" in every MR.</li>
+    <li>Someone else reviews and merges. Give the reviewer time to read.</li>
+    <li>Commit when you finish a change, not all at once on the last night.</li>
+    <li>If the board does not match reality, fix the board in the daily.</li>
+  </ol>
+  <div class="slide-footer"><p class="footer-bar">SI08 &middot; T18 &middot; Final advising session</p><p class="footer-page">8</p></div>
+</section>
+
+<section class="section-slide">
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-positiva.svg" alt="Inteli">
+  <p class="section-eyebrow">Part B</p><div class="accent-bar"></div>
+  <h2>Case discussion: Heathrow Terminal 5</h2>
+  <h3>On time, on budget, and still a bad opening day</h3>
+</section>
+
+<section class="content-slide">
+  <div class="top-bar"></div>
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-positiva.svg" alt="Inteli">
+  <div class="slide-title-area"><div class="accent-bar"></div><h2>The case: a £4.3bn megaproject that opened on 27 March 2008</h2></div>
+  <div class="duas">
+    <div><h4>The delivery</h4><ul>
+      <li>Six years of construction, delivered on time and within budget</li>
+      <li>The client, BAA, kept the project risk itself (the "T5 Agreement") instead of passing it to contractors</li>
+      <li>Integrated teams of suppliers working on shared goals, with BAA as the systems integrator</li>
+      <li>Studied as a model of megaproject management</li>
+    </ul></div>
+    <div><h4>The first day</h4><ul>
+      <li>36,584 passengers affected on day one</li>
+      <li>23,205 bags had to be sorted by hand, many trucked off site</li>
+      <li>Hundreds of flights cancelled in the first days</li>
+      <li>Parliament found two main causes: poor communication between owner and operator, and poor staff training and system testing</li>
+    </ul></div>
+  </div>
+  <p class="fonte">Sources: House of Commons Transport Committee, "The opening of Heathrow Terminal 5", 2008; Davies, A., Gann, D. and Douglas, T. (2009) Innovation in megaprojects: systems integration at London Heathrow Terminal 5. California Management Review, 51(2), 101-125. doi:10.2307/41166482. Full text (uploaded by the author): <a href="https://www.researchgate.net/publication/272553942_Innovation_in_Megaprojects_Systems_Integration_at_London_Heathrow_Terminal_5" target="_blank">researchgate.net/publication/272553942</a></p>
+  <div class="slide-footer"><p class="footer-bar">SI08 &middot; T18 &middot; Final advising session</p><p class="footer-page">10</p></div>
+</section>
+
+<section class="content-slide">
+  <div class="top-bar"></div>
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-positiva.svg" alt="Inteli">
+  <div class="slide-title-area"><div class="accent-bar"></div><h2>Discuss in your group (20 min), then share in 2 min</h2></div>
+  <ol class="lista">
+    <li><b>Success or failure?</b> T5 met time and cost. By which criteria would you call it a success, and by which a failure? Who decides?</li>
+    <li><b>Done vs. working.</b> The building was "done" but the operation was not ready. Compare with your Definition of Done: where could your project have its own "day one" failure in the hands of the Army?</li>
+    <li><b>Who integrates?</b> BAA held the risk and integrated dozens of suppliers. In your group, who integrated the work of the others? What did your kanban show, and what did it hide?</li>
+    <li><b>Thursday is your opening day.</b> Write three readiness checks you will run before the Sprint Review (test, rehearsal, who answers which question).</li>
+  </ol>
+  <p class="lista" style="font-size:17px">Read: Davies, Gann and Douglas (2009), <a href="https://www.researchgate.net/publication/272553942_Innovation_in_Megaprojects_Systems_Integration_at_London_Heathrow_Terminal_5" target="_blank">full text on ResearchGate</a></p>
+  <p class="aviso">Bring back one sentence for question 1 and your three checks for question 4.</p>
+  <div class="slide-footer"><p class="footer-bar">SI08 &middot; T18 &middot; Final advising session</p><p class="footer-page">11</p></div>
+</section>
+
+<section class="section-slide">
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-positiva.svg" alt="Inteli">
+  <p class="section-eyebrow">Part C</p><div class="accent-bar"></div>
+  <h2>Module exam: how you did</h2>
+  <h3>Applied on 11/12</h3>
+</section>
+
+<section class="content-slide" id="prova">
+  <div class="top-bar"></div>
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-positiva.svg" alt="Inteli">
+  <div class="slide-title-area"><div class="accent-bar"></div><h2>Class average 7.3: strong on the multiple choice, points lost on the essays</h2></div>
+  <div class="numeros-grandes">
+    <div class="numero"><p class="valor">7.34</p><p class="rotulo">class average (39 students)</p><p class="rotulo">median 7.5 &middot; range 4.4 to 9.3</p></div>
+    <div class="numero verde"><p class="valor">5.76 / 7</p><p class="rotulo">multiple choice (82%)</p><p class="rotulo">Math, Business, UX, Leadership: 94% or more</p></div>
+    <div class="numero destaque"><p class="valor">1.57 / 3</p><p class="rotulo">essays (52%)</p><p class="rotulo">Q21: 0.67 of 1.5 &middot; Q22: 0.90 of 1.5</p></div>
+  </div>
+  <table class="tab">
+    <tr><th>Grade</th><th class="n">9 or more</th><th class="n">8 to 9</th><th class="n">7 to 8</th><th class="n">6 to 7</th><th class="n">below 6</th></tr>
+    <tr><td>Students</td><td class="n">5</td><td class="n">6</td><td class="n">16</td><td class="n">6</td><td class="n">6</td></tr>
+  </table>
+  <div class="slide-footer"><p class="footer-bar">SI08 &middot; T18 &middot; Final advising session</p><p class="footer-page">13</p></div>
+</section>
+
+<section class="content-slide">
+  <div class="top-bar"></div>
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-positiva.svg" alt="Inteli">
+  <div class="slide-title-area"><div class="accent-bar"></div><h2>Where the points went</h2></div>
+  <div class="duas">
+    <div><h4>Multiple choice: Computing (64% correct)</h4><ul>
+      <li>Q8: 5% correct (key C; 21 of you chose A)</li>
+      <li>Q5: 49% &middot; Q4: 64% &middot; Q3: 69%</li>
+      <li>All other questions: 77% to 100%</li>
+    </ul>
+    <h4 style="margin-top:18px">Q21: raw data to the panel</h4><ul>
+      <li>Say what each layer stores, one transformation and one quality check (29 of 39 missed)</li>
+      <li>Decide which record wins (e-commerce or POS) and where you deduplicate (29)</li>
+      <li>Link returns to the original sale and quarantine missing SKUs (29)</li>
+      <li>Declare grain, measures and dimensions of the data mart (25)</li>
+    </ul></div>
+    <div><h4>Q22: clusters and the data story</h4><ul>
+      <li>Pick a chart that compares clusters faithfully: grouped bars or centroid scatter (27)</li>
+      <li>Write a clear key message and a proportionate next step, without accusing anyone (24)</li>
+      <li>Do the arithmetic: sums A = 85, B = 165, C = 210, so C (20)</li>
+      <li>Clusters describe spending profiles. They do not prove inefficiency or irregularity</li>
+    </ul></div>
+  </div>
+  <p class="aviso">The same gaps show up in the project: be explicit about data rules, and make the story match the data. Your individual feedback, question by question, will be in Adalove.</p>
+  <div class="slide-footer"><p class="footer-bar">SI08 &middot; T18 &middot; Final advising session</p><p class="footer-page">14</p></div>
+</section>
+
+<section class="section-slide">
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-positiva.svg" alt="Inteli">
+  <p class="section-eyebrow">Part D</p><div class="accent-bar"></div>
+  <h2>This week</h2>
+  <h3>Final slides, Sprint Review at the Army, deliveries</h3>
+</section>
+
+<section class="content-slide">
+  <div class="top-bar"></div>
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-positiva.svg" alt="Inteli">
+  <div class="slide-title-area"><div class="accent-bar"></div><h2>The last week of the module</h2></div>
+  <div class="cal">
+    <div><b>Mon 14/12</b>Final advising session (today)</div>
+    <div><b>Tue 15/12</b>Work on the final slides and artifacts</div>
+    <div class="forte"><b>Wed 16/12</b>Final slides due at 12:00</div>
+    <div class="forte"><b>Thu 17/12</b>Sprint Review at the Army. Bus leaves Inteli at 11:30.<br><br>All artifacts due at 23:29</div>
+    <div><b>Fri 18/12</b>Regular class with Prof. Afonso. Grades released.</div>
+  </div>
+  <div class="slide-footer"><p class="footer-bar">SI08 &middot; T18 &middot; Final advising session</p><p class="footer-page">16</p></div>
+</section>
+
+<section class="content-slide">
+  <div class="top-bar"></div>
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-positiva.svg" alt="Inteli">
+  <div class="slide-title-area"><div class="accent-bar"></div><h2>Thursday 17/12: Sprint Review at the Army</h2></div>
+  <ul class="lista">
+    <li>The review happens at the Army, with the partner.</li>
+    <li>We all go together by bus. <b>The bus leaves Inteli at 11:30.</b> Be there before that.</li>
+    <li>Every group member presents and answers questions. Agree today who answers what.</li>
+  </ul>
+  <p class="aviso"><b>Students who do not attend lose 20% of their individual grade.</b></p>
+  <div class="slide-footer"><p class="footer-bar">SI08 &middot; T18 &middot; Final advising session</p><p class="footer-page">17</p></div>
+</section>
+
+<section class="content-slide">
+  <div class="top-bar"></div>
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-positiva.svg" alt="Inteli">
+  <div class="slide-title-area"><div class="accent-bar"></div><h2>Deadlines</h2></div>
+  <table class="tab">
+    <tr><th>What</th><th>When</th><th>Why</th></tr>
+    <tr><td>Final Sprint Review slides</td><td><b>Wed 16/12, 12:00</b></td><td>We review them before the presentation to the Army</td></tr>
+    <tr><td>All module artifacts</td><td><b>Thu 17/12, 23:29</b></td><td>We grade on Friday morning</td></tr>
+    <tr><td>Grades</td><td>Fri 18/12</td><td>Released after grading</td></tr>
+  </table>
+  <p class="lista">Late artifacts cannot be graded in time for Friday.</p>
+  <div class="slide-footer"><p class="footer-bar">SI08 &middot; T18 &middot; Final advising session</p><p class="footer-page">18</p></div>
+</section>
+
+<section class="end-slide">
+  <img class="inteli-logo-header" src="../assets/img/inteli-logo-negativa.svg" alt="Inteli">
+  <div class="end-accent"></div>
+  <h1>Thank you, T18</h1>
+  <h3>It was a pleasure to advise you in this module</h3>
+  <p class="end-assinatura">Prof. José Romualdo &middot; Project advisor &middot; SI08 T18 &middot; 2026-2B</p>
+</section>
+
+</div></div>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+<script>Reveal.initialize({width:1280,height:720,center:false,margin:0,hash:true,slideNumber:false,transition:'fade'});</script>
+</body>
+</html>
